@@ -22,7 +22,7 @@ const OUR_TABS = [
 const QUIET_SECONDS = 600;
 
 const softButton =
-  "min-h-[52px] rounded-full bg-[#3d5046] px-6 text-[17px] font-medium text-white transition-colors hover:bg-[#4a6155]";
+  "min-h-[52px] rounded-full bg-[#3d5046] px-5 sm:px-6 text-[17px] font-medium text-white transition-colors hover:bg-[#4a6155]";
 const linkButton =
   "min-h-[52px] px-1 text-base font-medium text-white underline underline-offset-[5px] hover:text-white/80";
 
@@ -320,17 +320,14 @@ export function QuietWindow() {
             ))}
           </ul>
         )}
-        {allClosed && (
-          <div
-            role="status"
-            className="absolute right-5 top-0 flex w-[164px] flex-col gap-3.5 bg-[#f0c46b] px-[22px] pb-[76px] pt-9 text-[#202b25] sm:right-9"
-            style={{ clipPath: "polygon(0 0, 100% 0, 100% 100%, 50% 86%, 0 100%)" }}
-          >
-            <p className="font-serif text-3xl font-semibold leading-[1.1]">Tahle stačí.</p>
-            <p className="text-base leading-snug">Venku prší a nic po tobě nechce.</p>
-          </div>
-        )}
       </div>
+
+      {allClosed && (
+        <div role="status" className="flex flex-col gap-1">
+          <p className="font-serif text-[32px] leading-tight">A je klid.</p>
+          <p className="text-lg">Venku prší a nic po tobě nechce.</p>
+        </div>
+      )}
 
       {writing && (
         <form onSubmit={addTab} className="flex flex-col gap-2.5">
@@ -374,7 +371,7 @@ export function QuietWindow() {
       )}
 
       {allClosed && (
-        <div className="flex flex-wrap items-center gap-x-3.5 gap-y-2.5">
+        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-2.5 sm:gap-x-3.5">
           <button type="button" onClick={startQuiet} className={softButton}>
             Deset minut ticha
           </button>

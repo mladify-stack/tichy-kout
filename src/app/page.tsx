@@ -50,7 +50,7 @@ export default function HomePage() {
       </section>
 
       <section id="pohled" className="scroll-mt-4 bg-[#f3e6cb]">
-        <div className={`${container} grid items-center gap-16 py-[104px] lg:grid-cols-[2fr_3fr]`}>
+        <div className={`${container} grid items-center gap-10 py-[72px] lg:grid-cols-[2fr_3fr] lg:gap-16 lg:py-[104px]`}>
           <div className="flex min-w-0 flex-col gap-5">
             <h2 className="font-serif text-5xl font-medium leading-[1.08]">
               Mezi účty a letáky najdeš něco pro sebe
@@ -61,30 +61,33 @@ export default function HomePage() {
             </p>
             <p className="max-w-[440px]">Až ho dočteš, založ si s&nbsp;ním knížku.</p>
           </div>
-          <div className="flex min-w-0 flex-col">
+          <div className="flex min-w-0 max-w-[540px] flex-col gap-5 lg:justify-self-end">
             <Image
               src="/home/lampicka.jpg"
               alt="Líc pohledu: stoh starých knih, hrnek a rozsvícená lampa"
               width={1200}
               height={800}
-              sizes="(min-width: 1024px) 540px, 78vw"
-              className="aspect-[148/105] w-[78%] object-cover shadow-md"
+              sizes="(min-width: 640px) 540px, 100vw"
+              className="aspect-[148/105] w-full object-cover shadow-md"
             />
-            <div className="relative -mt-[72px] flex w-[86%] flex-wrap gap-6 self-end bg-white p-7 shadow-lg">
-              <p className="min-w-0 flex-[1.7_1_224px] font-handwriting text-[25px] leading-[1.22] text-[#2b5fad]">
-                Každý máme jednu knihu, kterou jsme odložili uprostřed věty. Najdi ji. Nemusíš ji
-                dočíst, jen se podívej, kde jsi tenkrát byla. Možná tam na tebe čeká kousek tebe.
-                Tenhle pohled si v&nbsp;ní nech jako záložku.
-              </p>
-              <div
-                aria-hidden
-                className="flex min-h-[148px] min-w-0 flex-[1_1_120px] flex-col gap-5 border-l border-sage-300 pl-6"
-              >
-                <div className="h-[68px] w-14 self-end border border-dashed border-sage-500" />
-                <div className="mt-auto h-px bg-sage-300" />
-                <div className="h-px bg-sage-300" />
-                <div className="h-px bg-sage-300" />
-                <div className="h-px bg-sage-300" />
+            {/* Rub drží poměr stran A6 a písmo se zmenšuje s ním, aby na mobilu zůstal pohledem */}
+            <div className="[container-type:inline-size]">
+              <div className="flex aspect-[148/105] gap-[4cqw] bg-white p-[5cqw] shadow-md">
+                <p className="min-w-0 flex-[1.75] self-center font-handwriting text-[5.4cqw] leading-[1.2] text-[#2b5fad]">
+                  Každý máme jednu knihu, kterou jsme odložili uprostřed věty. Najdi ji. Nemusíš ji
+                  dočíst, jen se podívej, kde jsi tenkrát byla. Možná tam na tebe čeká kousek tebe.
+                  Tenhle pohled si v&nbsp;ní nech jako záložku.
+                </p>
+                <div
+                  aria-hidden
+                  className="flex min-w-0 flex-1 flex-col gap-[5cqw] border-l border-sage-300 pl-[4cqw]"
+                >
+                  <div className="h-[15cqw] w-[12.5cqw] self-end border border-dashed border-sage-500" />
+                  <div className="mt-auto h-px bg-sage-300" />
+                  <div className="h-px bg-sage-300" />
+                  <div className="h-px bg-sage-300" />
+                  <div className="mb-[3cqw] h-px bg-sage-300" />
+                </div>
               </div>
             </div>
           </div>
