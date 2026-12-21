@@ -1,3 +1,4 @@
+import { OPERATOR } from "@/lib/operator";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -13,7 +14,8 @@ export default function GdprPage() {
       <section className="mt-8 space-y-4 text-sm text-muted-foreground">
         <h2 className="font-serif text-xl text-foreground">Správce údajů</h2>
         <p>
-          Správcem osobních údajů je provozovatel služby Tichý kout, kontakt: info@tichy-kout.cz.
+          Správcem osobních údajů a provozovatelkou webu Tichý kout je {OPERATOR.name},
+          IČO {OPERATOR.companyId}, {OPERATOR.address}. Kontakt: {OPERATOR.email}.
         </p>
 
         <h2 className="font-serif text-xl text-foreground">Jaké údaje zpracováváme</h2>
@@ -28,6 +30,18 @@ export default function GdprPage() {
         <p>
           Údaje zpracováváme za účelem plnění smlouvy, odeslání pohledu, fakturace a
           zákaznické podpory. Marketingové e-maily zasíláme pouze se souhlasem.
+        </p>
+
+        <h2 className="font-serif text-xl text-foreground">E-mail pro Tichou poštu</h2>
+        <p>
+          Když nám na úvodní stránce necháte e-mail, uložíme ho jen proto, abychom vám jednou
+          napsali, až půjde Tichá pošta objednat. Děláme to na základě vašeho souhlasu, který
+          můžete kdykoli odvolat zprávou na {OPERATOR.email}. E-mail smažeme po odeslání této
+          zprávy, nejpozději do 12 měsíců od přihlášení.
+        </p>
+        <p>
+          Vlastní záložky, které si na úvodní stránce napíšete, zůstávají jen ve vašem prohlížeči.
+          Nikam se neodesílají ani neukládají.
         </p>
 
         <h2 className="font-serif text-xl text-foreground">Doba uchování</h2>

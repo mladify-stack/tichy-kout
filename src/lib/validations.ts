@@ -42,6 +42,15 @@ export const contactSchema = z.object({
     .max(2000, "Zpráva je příliš dlouhá"),
 });
 
+export const subscribeSchema = z.object({
+  email: z
+    .string()
+    .trim()
+    .toLowerCase()
+    .max(254, "E-mail je příliš dlouhý")
+    .email("Tenhle e-mail nevypadá správně. Zkontroluj ho prosím."),
+});
+
 export const aiTextSchema = z.object({
   category: z.enum([
     "PODĚKOVÁNÍ",

@@ -230,3 +230,12 @@ model Payment {
 
   @@map("payments")
 }
+
+/// E-maily lidí, kteří chtějí vědět, až půjde Tichá pošta objednat
+model Subscriber {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  createdAt DateTime @default(now())
+
+  @@map("subscribers")
+}

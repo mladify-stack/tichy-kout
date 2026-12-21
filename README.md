@@ -64,10 +64,10 @@ Aplikace běží na [http://localhost:3000](http://localhost:3000).
 | `npm run db:migrate` | Migrace |
 | `npm run db:seed` | Naplnění pohledů a admin účtu |
 
-### Výchozí admin (po seedu)
+### Heslo do administrace
 
-- **E-mail:** `admin@tichy-kout.cz`
-- **Heslo:** `TichyKout2024!` — **změňte ihned po nasazení**
+Účet `admin@tichy-kout.cz` vytvoří `npm run db:seed`. Vlastní heslo nastavíte příkazem
+`npm run admin:heslo`. Další `db:seed` už ho nepřepíše.
 
 ## Struktura projektu
 

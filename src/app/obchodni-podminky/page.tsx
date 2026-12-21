@@ -1,3 +1,4 @@
+import { OPERATOR } from "@/lib/operator";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -16,6 +17,9 @@ export default function TermsPage() {
         <p>
           Tyto obchodní podmínky upravují vztah mezi provozovatelem služby Tichý kout
           (dále „prodávající“) a zákazníkem při nákupu tištěných pohledů s vlastním textem.
+        </p>
+        <p>
+          Prodávající: {OPERATOR.name}, IČO {OPERATOR.companyId}, {OPERATOR.address}.
         </p>
 
         <h2 className="font-serif text-xl text-foreground">2. Předmět smlouvy</h2>

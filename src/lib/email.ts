@@ -28,9 +28,9 @@ export async function sendOrderConfirmationEmail(params: {
     html: `
       <div style="font-family: Georgia, serif; max-width: 560px; margin: 0 auto; color: #3d4838;">
         <h1 style="font-weight: normal; font-size: 24px;">Děkujeme za důvěru</h1>
-        <p>Váš pohled pro <strong>${recipientName}</strong> jsme přijali.</p>
+        <p>Váš pohled pro <strong>${recipientName}</strong> jsme přijali a platba proběhla v pořádku.</p>
         <p>Objednávka <strong>${orderNumber}</strong> · ${total} Kč</p>
-        <p style="color: #788a68;">Brzy jej vytiskneme a odešleme poštou. Na cestě bude klid.</p>
+        <p style="color: #788a68;">Následující den jej vytiskneme a odešleme poštou.</p>
         <hr style="border: none; border-top: 1px solid #e8ebe3; margin: 24px 0;" />
         <p style="font-size: 14px; color: #96a586;">Tichý kout · tichy-kout.cz</p>
       </div>

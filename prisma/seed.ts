@@ -95,7 +95,7 @@ async function main() {
 
   await prisma.user.upsert({
     where: { email: "admin@tichy-kout.cz" },
-    update: { role: "ADMIN", passwordHash },
+    update: { role: "ADMIN" },
     create: {
       email: "admin@tichy-kout.cz",
       name: "Administrátor",

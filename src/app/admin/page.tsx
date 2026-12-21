@@ -84,11 +84,16 @@ export default function AdminPage() {
     <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
         <h1 className="font-serif text-3xl">Administrace</h1>
-        <Button asChild variant="outline">
-          <a href="/api/admin/orders/export" download>
-            Export CSV
-          </a>
-        </Button>
+        <div className="flex flex-wrap gap-3">
+          <Button asChild variant="outline">
+            <Link href="/admin/odberatele">E-maily pro Tichou poštu</Link>
+          </Button>
+          <Button asChild variant="outline">
+            <a href="/api/admin/orders/export" download>
+              Export CSV
+            </a>
+          </Button>
+        </div>
       </div>
 
       <div className="mt-6 flex flex-wrap gap-4">
