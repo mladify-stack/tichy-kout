@@ -68,11 +68,11 @@ export default function HomePage() {
               width={1200}
               height={800}
               sizes="(min-width: 640px) 540px, 100vw"
-              className="aspect-[148/105] w-full object-cover shadow-md"
+              className="aspect-[148/105] w-full rounded-3xl object-cover shadow-md"
             />
             {/* Rub drží poměr stran A6 a písmo se zmenšuje s ním, aby na mobilu zůstal pohledem */}
             <div className="[container-type:inline-size]">
-              <div className="flex aspect-[148/105] gap-[4cqw] bg-white p-[5cqw] shadow-md">
+              <div className="flex aspect-[148/105] gap-[4cqw] rounded-3xl bg-white p-[5cqw] shadow-md">
                 <p className="min-w-0 flex-[1.75] self-center font-handwriting text-[5.4cqw] leading-[1.2] text-[#2b5fad]">
                   Každý máme jednu knihu, kterou jsme odložili uprostřed věty. Najdi ji. Nemusíš ji
                   dočíst, jen se podívej, kde jsi tenkrát byla. Možná tam na tebe čeká kousek tebe.
